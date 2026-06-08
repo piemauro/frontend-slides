@@ -1,3 +1,7 @@
+> **Atribuição / Attribution:** Mirror do trabalho original de **Zara Zhang** ([@zarazhangrui](https://github.com/zarazhangrui)). Projeto original: [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides), licença MIT. Todo o crédito autoral é dele — este repositório apenas mantém disponível na conta [@piemauro](https://github.com/piemauro), com a LICENSE original e o histórico de commits preservados.
+
+---
+
 # Frontend Slides
 
 A coding-agent skill for creating stunning HTML presentations — from scratch or by converting PowerPoint files. It is packaged as a Claude Code plugin, and the core `SKILL.md` can also be read by other coding agents with filesystem and shell access.
